@@ -1,0 +1,45 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.7.11925.98 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "PersonManagementSystem", ".", "{A6A8D7CB-5B58-4D29-9A33-2D4C0B2A7A11}"
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "true"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/PersonManagementSystem"
+		Debug.AspNetCompiler.PhysicalPath = "..\PersonManagementSystem\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\PersonManagementSystem\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/PersonManagementSystem"
+		Release.AspNetCompiler.PhysicalPath = "..\PersonManagementSystem\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\PersonManagementSystem\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "55636"
+		SlnRelativePath = "..\PersonManagementSystem\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6A8D7CB-5B58-4D29-9A33-2D4C0B2A7A11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6A8D7CB-5B58-4D29-9A33-2D4C0B2A7A11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6A8D7CB-5B58-4D29-9A33-2D4C0B2A7A11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6A8D7CB-5B58-4D29-9A33-2D4C0B2A7A11}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B01EFF1D-65B7-4FFC-8213-898A2194719F}
+	EndGlobalSection
+EndGlobal
